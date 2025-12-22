@@ -1,0 +1,26 @@
+# Exclude everything except the templates and necessary files
+/*
+!template-basic/
+!template-pyth/
+!index.js
+!package.json
+!README.md
+!LICENSE
+
+# Exclude node_modules inside templates
+template-basic/**/node_modules
+template-pyth/**/node_modules
+
+# Exclude any .env files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Exclude Git-related files from templates
+template-basic/.git
+template-pyth/.git
+*/**/.gitmodules
+
+# Development files
+.gitignore
+.git
